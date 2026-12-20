@@ -47,7 +47,7 @@ I offer a unique blend of skills: I don't just write code; I build systems with 
 
 I am always open to discussing opportunities in **Cybersecurity Engineering**, **DevSecOps**, or **IT Governance**. Feel free to connect with me on LinkedIn or reach out via email.
 
-📧 **Email:** brillyarfendogautama@gmail.com
+📧 **Email:** brillyarma@gmail.com
 📍 **Location:** Depok, Indonesia
 🔗 www.linkedin.com/in/brilly-arfendo-gautama 
 
