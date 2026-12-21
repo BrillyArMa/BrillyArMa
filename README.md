@@ -30,3 +30,14 @@ And behind all three, a background in IT audit (ISO 27001, COBIT, risk managemen
 - 🤖 Building agentic AI that helps with my work, running on open models at home
 - 💼 Looking for remote freelance projects in **AI automation** and **web apps**
 - 💬 Always up for a chat about **business ideas, AI, cybersecurity** or anything in between. No pitch needed, just say hi.
+
+## 🚀 Featured projects
+
+| Project | In one line | |
+|---|---|---|
+| 💬 **AI WhatsApp Chat Bot** <br>Cendana Music Studio | Answers questions, checks the calendar, works out the price and books sessions, with AI running on my own PC. | [Read the case](https://github.com/brillyarma/project-showcase/tree/main/whatsapp-bot-cendana/Readme.md) |
+| 🔐 **Private LLM Infrastructure** <br>Personal project | A private AI setup at home, reachable from my phone and laptop. My data stays on my own hardware. | [Read the case](https://github.com/brillyarma/project-showcase/tree/main/private-llm-infrastructure/Readme.md) |
+| 📊 **RAISA** <br>Telkomsel | Replaced Google Forms and spreadsheets for GraPARI outlets. Won *Best Application of Sales Directorate* (2020). | [Read the case](https://github.com/brillyarma/project-showcase/tree/main/RAISA/Readme.md) |
+| 🧩 **Business Solution Analysis** <br>Telkomsel | Sat between business users and IT: wireframes, 4+ BRDs and a database migration plan. | [Read the case](https://github.com/brillyarma/project-showcase/tree/main/business-solution-analysis-data-strategy/Readme.md) |
+
+More in the [**project showcase →**](https://github.com/BrillyArMa/project-showcase/blob/main/README.md) (including the MBJJ data system and others).
