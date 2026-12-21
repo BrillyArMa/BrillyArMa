@@ -41,3 +41,17 @@ And behind all three, a background in IT audit (ISO 27001, COBIT, risk managemen
 | 🧩 **Business Solution Analysis** <br>Telkomsel | Sat between business users and IT: wireframes, 4+ BRDs and a database migration plan. | [Read the case](https://github.com/brillyarma/project-showcase/tree/main/business-solution-analysis-data-strategy/Readme.md) |
 
 More in the [**project showcase →**](https://github.com/BrillyArMa/project-showcase/blob/main/README.md) (including the MBJJ data system and others).
+
+## 🛠️ Tech stack
+
+**Automation and AI**<br>
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![LM Studio](https://img.shields.io/badge/LM_Studio-555555?style=flat) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat&logo=tailscale&logoColor=white) ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat&logo=uipath&logoColor=white)
+
+**Web**<br>
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+**Data**<br>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat&logo=apachehadoop&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+
+**Security and governance**<br>
+![ISO 27001](https://img.shields.io/badge/ISO_27001-555555?style=flat) ![COBIT](https://img.shields.io/badge/COBIT-555555?style=flat) ![NIST CSF](https://img.shields.io/badge/NIST_CSF-555555?style=flat) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh-555555?style=flat) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
