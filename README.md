@@ -59,3 +59,10 @@ More in the [**project showcase →**](https://github.com/BrillyArMa/project-sho
 ## 🛡️ The auditor's eye
 
 I started in internal audit, IT audit, and it shows. My projects come with decisions written down, access by role, and a checklist before anything goes public. My background includes internal audits and IT security audits at Badan Narkotika Nasional (BNN), plus certifications in IT auditing and cybersecurity.
+
+## 😄 A few fun facts
+
+- 🏠 I run AI models on a PC at home, and my phone and laptop connect to it from anywhere. My own little AI hub.
+- 🏫 One of my first real web apps, built in 2017, helped high school students find and join extracurricular activities.
+- ✏️ I like to draw the wireframe first. Agreeing on a picture is easier than agreeing on a paragraph.
+- 🗣️ If something can't be built the way it was asked, I'll say so plainly, and bring an alternative.
