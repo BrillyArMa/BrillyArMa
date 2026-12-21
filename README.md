@@ -24,3 +24,9 @@
 - 🧩 **Business-to-IT translation.** I turn "I need something that..." into wireframes and requirements the IT team can actually build.
 
 And behind all three, a background in IT audit (ISO 27001, COBIT, risk management) that makes me ask the boring but important questions early.
+
+## 🔭 Right now
+
+- 🤖 Building agentic AI that helps with my work, running on open models at home
+- 💼 Looking for remote freelance projects in **AI automation** and **web apps**
+- 💬 Always up for a chat about **business ideas, AI, cybersecurity** or anything in between. No pitch needed, just say hi.
