@@ -55,3 +55,7 @@ More in the [**project showcase →**](https://github.com/BrillyArMa/project-sho
 
 **Security and governance**<br>
 ![ISO 27001](https://img.shields.io/badge/ISO_27001-555555?style=flat) ![COBIT](https://img.shields.io/badge/COBIT-555555?style=flat) ![NIST CSF](https://img.shields.io/badge/NIST_CSF-555555?style=flat) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh-555555?style=flat) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+
+## 🛡️ The auditor's eye
+
+I started in internal audit, IT audit, and it shows. My projects come with decisions written down, access by role, and a checklist before anything goes public. My background includes internal audits and IT security audits at Badan Narkotika Nasional (BNN), plus certifications in IT auditing and cybersecurity.
