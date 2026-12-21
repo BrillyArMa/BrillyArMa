@@ -66,3 +66,20 @@ I started in internal audit, IT audit, and it shows. My projects come with decis
 - 🏫 One of my first real web apps, built in 2017, helped high school students find and join extracurricular activities.
 - ✏️ I like to draw the wireframe first. Agreeing on a picture is easier than agreeing on a paragraph.
 - 🗣️ If something can't be built the way it was asked, I'll say so plainly, and bring an alternative.
+
+## 🤝 Let's work together
+
+I'm open to **remote freelance projects** (GMT+7), and I'm always happy to talk about IT governance and security too.
+
+🌐 English is great, and **bisa ngobrol santai dalam Bahasa Indonesia** juga. 🇮🇩
+
+📧 **Email:** [brillyarma@gmail.com](mailto:brillyarma@gmail.com)<br>
+🔗 **LinkedIn:** [brilly-arfendo-gautama](https://www.linkedin.com/in/brilly-arfendo-gautama)<br>
+📍 **Location:** Depok, Indonesia
+
+---
+
+<p align="center">
+  <a href="https://github.com/stats-organization/github-stats-extended"><img alt="Brilly's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=brillyarma&show_icons=true&theme=dark_github" height="165"></a>
+  <a href="https://github.com/BrillyArMa/project-showcase"><img alt="project-showcase repository" src="https://github-stats-extended.vercel.app/api/pin/?username=brillyarma&repo=project-showcase&theme=dark_github" height="165"></a>
+</p>
